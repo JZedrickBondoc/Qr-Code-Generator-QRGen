@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QRGen</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+  <!-- animated background canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- navbar -->
+  <nav>
+    <div class="logo">QR<span>Gen</span></div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- hero section -->
+  <section class="hero" id="home">
+    <div class="hero-badge">✦ Free &amp; No Sign-up Required</div>
+    <h1>Generate QR Codes<br><span class="gradient-text">Instantly</span></h1>
+    <p>Create stunning QR codes for URLs, text, WiFi, and more in seconds.<br>No ads. No limits. Just results.</p>
+    <a href="#generator" class="hero-cta">Start Generating →</a>
+  </section>
+
+  <!-- qr generator -->
+  <section class="generator-section" id="generator">
+    <div class="generator-card">
+      <div class="card-header">
+        <h2>QR Code Generator</h2>
+      </div>
+      <input type="text" id="qr-input" placeholder="Enter URL or text..." />
+      <div class="buttons">
+        <button onclick="generateQR()">⚡ Generate QR</button>
+        <button class="download-btn" onclick="downloadQR()">↓ Download</button>
+      </div>
+      <div id="qr-code">
+        <div class="placeholder-inner">
+          <div class="qr-placeholder-icon">▦</div>
+          <p class="placeholder">Your QR code will appear here</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- features -->
+  <section class="features" id="features">
+    <div class="section-title">
+      <h2>Why Choose <span class="gradient-text">QRGen?</span></h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Fast Generation</h3>
+        <p>Create QR codes instantly with zero delay.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">↓</div>
+        <h3>Easy Download</h3>
+        <p>Download QR codes in one click as PNG.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">◈</div>
+        <h3>Responsive Design</h3>
+        <p>Works perfectly on desktop and mobile.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">✦</div>
+        <h3>No Sign-up</h3>
+        <p>Use it completely free, no account needed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer id="about">
+    <div class="footer-logo">QR<span>Gen</span></div>
+    <p class="footer-tagline">The smartest way to generate QR codes.</p>
+    <p class="footer-copy">© 2026 QRGen. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="particles.js"></script>
+</body>
+</html>
